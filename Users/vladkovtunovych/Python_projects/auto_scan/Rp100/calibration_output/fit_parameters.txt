@@ -1,0 +1,12 @@
+POLYNOMIAL FIT PARAMETERS (degree 2)
+========================================
+
+Forward sweep (0→max V):
+  c0 (x^0) = 8.574168e+11 Hz
+  c1 (x^1) = -1.736525e+05 Hz
+  c2 (x^2) = 8.792552e-03 Hz
+
+Backward sweep (max→0 V):
+  c0 (x^0) = -1.132471e+11 Hz
+  c1 (x^1) = 2.293735e+04 Hz
+  c2 (x^2) = -1.161346e-03 Hz

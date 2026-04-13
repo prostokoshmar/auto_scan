@@ -1,0 +1,3 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/vladkovtunovych/Desktop/auto_scan/Rp100/manim/media/videos/frequency_voltage_manim/1080p60/partial_movie_files/PlotAnimation/2621265332_2090113956_3960797439.mp4'
+file 'file:/Users/vladkovtunovych/Desktop/auto_scan/Rp100/manim/media/videos/frequency_voltage_manim/1080p60/partial_movie_files/PlotAnimation/4272032393_1295674776_2451827527.mp4'

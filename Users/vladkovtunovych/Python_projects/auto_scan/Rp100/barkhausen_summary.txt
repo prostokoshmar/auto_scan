@@ -1,0 +1,26 @@
+BARKHAUSEN ANALYSIS SUMMARY - LaAlO₃
+============================================================
+
+EVENTS DETECTED:
+  Forward:  0 events
+  Backward: 0 events
+  Ratio (fwd/bwd): 0.00
+
+TOTAL AMPLITUDE |Δf|:
+  Forward:  0.0 Hz
+  Backward: 0.0 Hz
+  Ratio (fwd/bwd): 0.00
+
+MEAN EVENT SIZE:
+  Forward:  0.00 Hz
+  Backward: 0.00 Hz
+
+ANALYSIS PARAMETERS:
+  Trend method: savgol
+  Threshold: 5.0σ
+  Noise level (forward): 5.30 Hz
+  Noise level (backward): 5.33 Hz
+
+CONTROL TESTS:
+  Shuffle test ratio: 0.00
+  Smoothing sensitivity (CV): 0.00

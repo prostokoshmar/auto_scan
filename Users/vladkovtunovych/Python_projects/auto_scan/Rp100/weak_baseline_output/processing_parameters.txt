@@ -1,0 +1,10 @@
+WEAK BASELINE REMOVAL PARAMETERS
+========================================
+
+Smoothing scale: 1.5 V
+Edge exclusion: 5.0 V
+Valid voltage range: 5.0 to 65.0 V
+
+Statistics (valid regions only):
+  Forward residual - Std: 93.89 Hz
+  Backward residual - Std: 93.68 Hz
